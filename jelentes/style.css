@@ -1,0 +1,10 @@
+@page { size: A4; margin: 16mm 16mm 16mm 16mm; }
+body { font-family: "DejaVu Sans", sans-serif; font-size: 10pt; line-height: 1.45; color: #1a1a1a; max-width: none; margin: 0; }
+header { margin-bottom: 8px; } h1.title { font-size: 16pt; margin: 0 0 2px; } p.subtitle { margin: 0; color: #555; }
+p.author, p.date { display: none; }
+h2 { font-size: 12pt; margin: 14px 0 4px; border-bottom: 1px solid #ccc; padding-bottom: 2px; }
+table { border-collapse: collapse; margin: 6px 0; font-size: 9pt; width: 100%; } th, td { border: 1px solid #bbb; padding: 3px 5px; } th { background: #eef2f6; }
+blockquote { margin: 6px 0; padding: 4px 10px; background: #fff8e1; border-left: 3px solid #e0a800; }
+figure { margin: 8px 0; text-align: center; page-break-inside: avoid; } img { max-width: 100%; } figcaption { font-size: 8.5pt; color: #555; }
+figure:has(img[src*="gorbek"]) img { max-width: 78%; }
+code { font-size: 8.5pt; } ul { padding-left: 18px; margin: 4px 0; } li { margin: 2px 0; }
